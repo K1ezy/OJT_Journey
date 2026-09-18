@@ -57,6 +57,7 @@ function initTerminal() {
 <div class="terminal-line">  <span class="cmd-highlight">whoami</span>    - Profile, university, and training overview</div>
 <div class="terminal-line">  <span class="cmd-highlight">skills</span>    - Technical proficiencies &amp; developer stack</div>
 <div class="terminal-line">  <span class="cmd-highlight">projects</span>  - Internship GitHub repositories &amp; links</div>
+<div class="terminal-line">  <span class="cmd-highlight">libre</span>     - Libre-Library Flagship Local RAG overview</div>
 <div class="terminal-line">  <span class="cmd-highlight">weeks</span>     - Summary of weekly milestones (1 through 7)</div>
 <div class="terminal-line">  <span class="cmd-highlight">hours</span>     - Civil Service Form 48 DTR breakdown (324h)</div>
 <div class="terminal-line">  <span class="cmd-highlight">cert</span>      - Certificate of Completion details</div>
@@ -79,26 +80,42 @@ function initTerminal() {
     skills: () => `
 <div class="terminal-line"><span class="cmd-highlight">FRONTEND:</span> HTML5 (Semantic &amp; Accessible), Modern CSS (Flexbox, Grid, Cascade, Responsive), JavaScript (ES6+ Classes, Async/Await, DOM), Next.js, React.js</div>
 <div class="terminal-line"><span class="cmd-highlight">BACKEND &amp; DATABASES:</span> Node.js, Express REST APIs, MySQL 8.0, PostgreSQL (Supabase), pgvector, Connection Pooling, Docker Containerization</div>
-<div class="terminal-line"><span class="cmd-highlight">AI &amp; DATA:</span> Local RAG Pipelines, Vector Search, Google Gemini 2.5 Flash, ChromaDB, Prompt Engineering</div>
+<div class="terminal-line"><span class="cmd-highlight">AI &amp; LOCAL RAG:</span> ChromaDB (Vector Store), Ollama (granite3.1-moe, nomic-embed-text), Google Gemini 2.5 Flash, Local Embeddings, Semantic Search</div>
 <div class="terminal-line"><span class="cmd-highlight">TOOLS &amp; HARDWARE:</span> Git/GitHub (Branching, Rebasing, Detached HEAD), 3D Printing (Fusion 360, Bambu Studio), Computer Troubleshooting</div>
     `,
 
     projects: () => `
-<div class="terminal-line"><strong style="color:#38bdf8;">1. Tech-Echo (TSH) — Sustainability Hub</strong></div>
+<div class="terminal-line"><strong style="color:#38bdf8;">★ 1. Tech-Echo (TSH) — Sustainability Hub (Flagship)</strong></div>
 <div class="terminal-line">   Stack: Next.js + Supabase + pgvector + Gemini 2.5 Flash + iFixit API</div>
 <div class="terminal-line">   Repo: <a href="https://github.com/K1ezy/TECH-ECHO-TSH-" target="_blank" style="color:#7dd3fc;">github.com/K1ezy/TECH-ECHO-TSH-</a></div>
 
-<div class="terminal-line"><strong style="color:#38bdf8;">2. Inventory-Tracker-Activity-v1.1</strong></div>
+<div class="terminal-line"><strong style="color:#c084fc;">★ 2. Libre-Library — Local RAG Digital Library (Flagship)</strong></div>
+<div class="terminal-line">   Stack: Python + ChromaDB + Ollama (nomic-embed / granite3.1) + PyPDF</div>
+<div class="terminal-line">   Repo: <a href="https://github.com/K1ezy/Kieser-s-Libre-Library" target="_blank" style="color:#c084fc;">github.com/K1ezy/Kieser-s-Libre-Library</a></div>
+
+<div class="terminal-line"><strong style="color:#38bdf8;">3. Inventory-Tracker-Activity-v1.1</strong></div>
 <div class="terminal-line">   Stack: Vanilla JavaScript ES6 Classes, DOM Manipulation (3D print queue manager)</div>
 <div class="terminal-line">   Repo: <a href="https://github.com/K1ezy/Inventory-Tracker-Activity-v1.1" target="_blank" style="color:#7dd3fc;">github.com/K1ezy/Inventory-Tracker-Activity-v1.1</a></div>
 
-<div class="terminal-line"><strong style="color:#38bdf8;">3. sql-activity2-ojt-store</strong></div>
+<div class="terminal-line"><strong style="color:#38bdf8;">4. sql-activity2-ojt-store</strong></div>
 <div class="terminal-line">   Stack: Dockerized MySQL Relational Database, Multi-table JOINs, Automation</div>
 <div class="terminal-line">   Repo: <a href="https://github.com/K1ezy/sql-activity2-ojt-store" target="_blank" style="color:#7dd3fc;">github.com/K1ezy/sql-activity2-ojt-store</a></div>
 
-<div class="terminal-line"><strong style="color:#38bdf8;">4. task-api</strong></div>
+<div class="terminal-line"><strong style="color:#38bdf8;">5. task-api</strong></div>
 <div class="terminal-line">   Stack: Node.js, Express.js, Docker MySQL REST API</div>
 <div class="terminal-line">   Repo: <a href="https://github.com/K1ezy/task-api" target="_blank" style="color:#7dd3fc;">github.com/K1ezy/task-api</a></div>
+    `,
+
+    libre: () => `
+<div class="terminal-line"><strong style="color:#c084fc;">★ FLAGSHIP PLATFORM: LIBRE-LIBRARY (LOCAL RAG)</strong></div>
+<div class="terminal-line">TYPE: Offline-First AI Digital Library &amp; Semantic Document RAG</div>
+<div class="terminal-line">STACK: Python, ChromaDB, Ollama (granite3.1-moe:1b, nomic-embed-text), PyPDF</div>
+<div class="terminal-line">CORE ARCHITECTURE:</div>
+<div class="terminal-line">  • Persistent vector storage with ChromaDB client</div>
+<div class="terminal-line">  • Ollama local embeddings (nomic-embed-text) for zero cloud dependencies</div>
+<div class="terminal-line">  • Semantic book search, interactive reader, study planner, and note suite</div>
+<div class="terminal-line">  • Local LLM document synthesis without hallucination</div>
+<div class="terminal-line">REPO: <a href="https://github.com/K1ezy/Kieser-s-Libre-Library" target="_blank" style="color:#c084fc;">github.com/K1ezy/Kieser-s-Libre-Library</a></div>
     `,
 
     weeks: () => `
