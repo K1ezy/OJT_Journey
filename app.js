@@ -4,6 +4,7 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initThemeToggle();
   initMobileNav();
   initTerminal();
   initJournalFilters();
@@ -13,6 +14,48 @@ document.addEventListener('DOMContentLoaded', () => {
   initBackToTop();
   initScrollSpy();
 });
+
+/* ==========================================================================
+   0. Theme Toggle (Midnight Academic ↔ Daylight Campus)
+   ========================================================================== */
+function initThemeToggle() {
+  const toggleBtn = document.getElementById('btn-theme-toggle');
+  const mobileToggleBtn = document.getElementById('btn-mobile-theme-toggle');
+  const themeLabel = toggleBtn ? toggleBtn.querySelector('.theme-toggle-label') : null;
+  const themeIcon = toggleBtn ? toggleBtn.querySelector('.theme-icon') : null;
+
+  const savedTheme = localStorage.getItem('nemsu-theme') || 'dark';
+  if (savedTheme === 'light') {
+    document.body.classList.add('light-theme');
+    updateThemeUI('light');
+  } else {
+    document.body.classList.remove('light-theme');
+    updateThemeUI('dark');
+  }
+
+  function updateThemeUI(theme) {
+    if (theme === 'light') {
+      if (themeLabel) themeLabel.textContent = 'Daylight Campus';
+      if (themeIcon) themeIcon.textContent = '☀️';
+      if (mobileToggleBtn) mobileToggleBtn.textContent = '☀️ Theme: Daylight Campus';
+    } else {
+      if (themeLabel) themeLabel.textContent = 'Midnight Academic';
+      if (themeIcon) themeIcon.textContent = '🎓';
+      if (mobileToggleBtn) mobileToggleBtn.textContent = '🎓 Theme: Midnight Academic';
+    }
+  }
+
+  function toggleTheme() {
+    const isLight = document.body.classList.toggle('light-theme');
+    const newTheme = isLight ? 'light' : 'dark';
+    localStorage.setItem('nemsu-theme', newTheme);
+    updateThemeUI(newTheme);
+    showToast(isLight ? 'Switched to NEMSU Daylight Campus theme' : 'Switched to NEMSU Midnight Academic theme');
+  }
+
+  if (toggleBtn) toggleBtn.addEventListener('click', toggleTheme);
+  if (mobileToggleBtn) mobileToggleBtn.addEventListener('click', toggleTheme);
+}
 
 /* ==========================================================================
    1. Mobile Drawer Navigation
@@ -55,6 +98,7 @@ function initTerminal() {
     help: () => `
 <div class="terminal-line"><span class="cmd-highlight">Available Commands:</span></div>
 <div class="terminal-line">  <span class="cmd-highlight">whoami</span>    - Profile, university, and training overview</div>
+<div class="terminal-line">  <span class="cmd-highlight">nemsu</span>     - North Eastern Mindanao State University profile &amp; values</div>
 <div class="terminal-line">  <span class="cmd-highlight">skills</span>    - Technical proficiencies &amp; developer stack</div>
 <div class="terminal-line">  <span class="cmd-highlight">projects</span>  - Internship GitHub repositories &amp; links</div>
 <div class="terminal-line">  <span class="cmd-highlight">libre</span>     - Libre-Library Flagship Local RAG overview</div>
@@ -75,6 +119,21 @@ function initTerminal() {
 <div class="terminal-line">SUPERVISOR: Enrico Emil Dela Rosa (CEO &amp; Software Engineer)</div>
 <div class="terminal-line">OJT COORDINATOR: Virgilio F. Tuga Jr. MSCS (CAR)</div>
 <div class="terminal-line">STATUS: <span style="color:#34d399;font-weight:700;">Completed (324 Hours Rendered)</span></div>
+    `,
+
+    nemsu: () => `
+<div class="terminal-line"><strong style="color:#f2b705;">★ NORTH EASTERN MINDANAO STATE UNIVERSITY (NEMSU)</strong></div>
+<div class="terminal-line">CAMPUS: Tandag Campus (Main) — Surigao del Sur, Philippines</div>
+<div class="terminal-line">OFFICIAL PORTAL: <a href="https://www.nemsu.edu.ph" target="_blank" style="color:#60a5fa;">https://www.nemsu.edu.ph</a></div>
+<div class="terminal-line"><span class="cmd-highlight">ACADEMIC CORE VALUES:</span></div>
+<div class="terminal-line">  • <span style="color:#38bdf8;font-weight:700;">Excellence</span>       - Continuous academic mastery and technical rigor</div>
+<div class="terminal-line">  • <span style="color:#f8fafc;font-weight:700;">Integrity</span>        - Ethical software engineering and open collaboration</div>
+<div class="terminal-line">  • <span style="color:#f2b705;font-weight:700;">Optimism</span>         - Transformative tech development for Caraga region</div>
+<div class="terminal-line">  • <span style="color:#10b981;font-weight:700;">Sustainability</span>   - Future-proof solutions and offline-first AI</div>
+<div class="terminal-line">  • <span style="color:#f43f5e;font-weight:700;">Service</span>          - Computing solutions dedicated to community empowerment</div>
+<div class="terminal-line">PROGRAM: Bachelor of Science in Computer Science (BSCS) — Class of 2026</div>
+<div class="terminal-line">OJT COORDINATOR: Virgilio F. Tuga Jr. MSCS (CAR)</div>
+<div class="terminal-line">PRACTICUM STATUS: <span style="color:#34d399;font-weight:700;">324 Hours Verified &amp; Completed</span></div>
     `,
 
     skills: () => `
@@ -191,7 +250,7 @@ function initTerminal() {
     // Print command line
     const cmdEcho = document.createElement('div');
     cmdEcho.className = 'terminal-line';
-    cmdEcho.innerHTML = `<span class="terminal-prompt">kieser@raicom:~$</span> <span style="color:#fff;">${escapeHtml(trimmed)}</span>`;
+    cmdEcho.innerHTML = `<span class="terminal-prompt">kieser@nemsu-raicom:~$</span> <span style="color:#fff;">${escapeHtml(trimmed)}</span>`;
     output.appendChild(cmdEcho);
 
     const parts = trimmed.split(' ');

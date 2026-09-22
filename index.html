@@ -24,11 +24,11 @@
   
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="dark-theme">
   <!-- Ambient background glow blobs -->
@@ -40,9 +40,10 @@
   <header class="site-header" id="site-header">
     <div class="nav-container">
       <a href="#hero" class="brand-logo" id="nav-brand-logo">
+        <img src="assets/images/nemsu_logo.jpeg" alt="NEMSU Seal" class="brand-nemsu-seal">
         <span class="logo-terminal-symbol">&gt;_</span>
         <span class="logo-name">K1EZY<span class="accent-dot">.</span>DEV</span>
-        <span class="badge-status">● 324h Completed</span>
+        <span class="badge-status">● NEMSU 324h</span>
       </a>
 
       <nav class="desktop-nav" id="desktop-nav" aria-label="Main Navigation">
@@ -55,6 +56,10 @@
       </nav>
 
       <div class="nav-actions">
+        <button class="btn btn-theme-toggle" id="btn-theme-toggle" title="Toggle NEMSU Theme (Midnight Academic / Daylight Campus)" aria-label="Toggle theme">
+          <span class="theme-icon">🎓</span>
+          <span class="theme-toggle-label">Midnight Academic</span>
+        </button>
         <button class="btn btn-secondary btn-sm" id="btn-copy-link" title="Copy Blogsite Link">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
           <span class="btn-text">Share Link</span>
@@ -79,6 +84,7 @@
         <a href="#gallery" class="mobile-nav-link">Documentation</a>
         <a href="#evaluation" class="mobile-nav-link">Evaluation</a>
         <div class="mobile-nav-buttons">
+          <button class="btn btn-secondary btn-block" id="btn-mobile-theme-toggle">🎓 Toggle NEMSU Theme</button>
           <button class="btn btn-secondary btn-block" id="btn-mobile-share">Copy Blogsite Link</button>
           <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">GitHub Profile (@K1ezy)</a>
         </div>
@@ -92,7 +98,8 @@
       <div class="container hero-grid">
         <div class="hero-content">
           <div class="hero-eyebrow">
-            <span class="pill-tag"><span class="pulse-dot"></span> Raicom LLC × NEMSU Practicum</span>
+            <span class="pill-tag pill-nemsu"><span class="pulse-dot"></span> North Eastern Mindanao State University</span>
+            <span class="pill-tag pill-gold">Raicom LLC Practicum</span>
             <span class="pill-tag pill-glass">BSCS Batch 2026</span>
           </div>
 
@@ -105,6 +112,18 @@
             On-the-Job Training journey as a Full-Stack Web Development Trainee at <strong>RAICOM LLC</strong> 
             (Kairos Coffee 2nd Floor, Tandag City) for <strong>North Eastern Mindanao State University (NEMSU)</strong>.
           </p>
+
+          <!-- Official NEMSU Visual Identity Values Bar -->
+          <div class="nemsu-values-strip">
+            <div class="values-label">NEMSU CORE VALUES:</div>
+            <div class="values-items">
+              <span class="val-item val-blue" title="Excellence"><span class="val-dot"></span> Excellence</span>
+              <span class="val-item val-white" title="Integrity"><span class="val-dot"></span> Integrity</span>
+              <span class="val-item val-gold" title="Optimism"><span class="val-dot"></span> Optimism</span>
+              <span class="val-item val-green" title="Sustainability"><span class="val-dot"></span> Sustainability</span>
+              <span class="val-item val-maroon" title="Service"><span class="val-dot"></span> Service</span>
+            </div>
+          </div>
 
           <div class="hero-meta-badges">
             <div class="meta-item">
@@ -244,20 +263,21 @@
           <div class="terminal-body" id="terminal-screen" tabindex="0" role="region" aria-label="Terminal output">
             <div class="terminal-output" id="terminal-output">
               <div class="terminal-line banner-line">========================================================</div>
-              <div class="terminal-line banner-line">KIESER LEANDRO Y. LOREN — OJT CLI SHELL (RAICOM LLC)</div>
+              <div class="terminal-line banner-line">KIESER LEANDRO Y. LOREN — OJT CLI SHELL (RAICOM LLC × NEMSU)</div>
               <div class="terminal-line">Type <span class="cmd-highlight">help</span> to view available commands, or click any prompt pill below.</div>
               <div class="terminal-line banner-line">========================================================</div>
             </div>
 
             <div class="terminal-input-row">
-              <span class="terminal-prompt">kieser@raicom:~$</span>
-              <input type="text" id="terminal-input" class="terminal-input" placeholder="try typing 'whoami', 'skills', 'projects', or 'cert'..." autocomplete="off" spellcheck="false">
+              <span class="terminal-prompt">kieser@nemsu-raicom:~$</span>
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="try typing 'whoami', 'nemsu', 'skills', 'projects', or 'cert'..." autocomplete="off" spellcheck="false">
             </div>
           </div>
 
           <div class="terminal-quick-pills">
             <span class="quick-pills-label">Quick Commands:</span>
             <button class="pill-btn" data-cmd="whoami">whoami</button>
+            <button class="pill-btn pill-btn-gold" data-cmd="nemsu">nemsu</button>
             <button class="pill-btn" data-cmd="skills">skills</button>
             <button class="pill-btn" data-cmd="projects">projects</button>
             <button class="pill-btn" data-cmd="libre" style="color: #c084fc; border-color: rgba(168, 85, 247, 0.35);">libre</button>
@@ -1009,6 +1029,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
