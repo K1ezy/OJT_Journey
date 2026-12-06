@@ -661,16 +661,8 @@ code {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.35rem;
-}
-
-.projects-grid .project-card {
-  grid-column: span 2;
-}
-
-.projects-grid .project-card--wide {
-  grid-column: span 3;
 }
 
 .project-card {
@@ -1979,15 +1971,6 @@ html.has-js [data-reveal].is-visible {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .projects-grid .project-card,
-  .projects-grid .project-card--wide {
-    grid-column: span 1;
-  }
-
-  .projects-grid .project-card:last-child {
-    grid-column: span 2;
-  }
-
   .stack-strip {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2045,10 +2028,6 @@ html.has-js [data-reveal].is-visible {
   .projects-grid,
   .gallery-grid {
     grid-template-columns: 1fr;
-  }
-
-  .projects-grid .project-card:last-child {
-    grid-column: span 1;
   }
 
   .week-trigger {
