@@ -3,570 +3,576 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kieser Leandro Y. Loren | OJT Journey Blogsite — Raicom LLC & NEMSU</title>
-  <meta name="description" content="Official OJT Narrative & Engineering Blogsite of Kieser Leandro Y. Loren — 324 Hours of Full-Stack Web Development Training at Raicom LLC for North Eastern Mindanao State University (NEMSU).">
+  <title>Kieser Leandro Y. Loren — OJT Portfolio</title>
+  <meta name="description" content="Software engineering portfolio and 324-hour OJT record of Kieser Leandro Y. Loren — Full-Stack Web Development Trainee at Raicom LLC for North Eastern Mindanao State University (NEMSU).">
   <meta name="author" content="Kieser Leandro Y. Loren">
-  <meta name="keywords" content="Kieser Loren, OJT Journey, Raicom LLC, NEMSU, Computer Science Practicum, Full-Stack Web Development, Portfolio, Tech-Echo, K1ezy">
-  
-  <!-- Open Graph / Meta -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Kieser Leandro Y. Loren | OJT Journey Blogsite">
-  <meta property="og:description" content="324 Hours of Full-Stack Web Development & Engineering at Raicom LLC (Kairos Coffee 2nd Floor, Tandag City) — BSCS Practicum at NEMSU.">
-  <meta property="og:image" content="assets/images/certificate_completion.jpg">
-  
-  <!-- Cache Invalidation -->
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
 
-  <!-- Favicon -->
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kieser Leandro Y. Loren — OJT Portfolio">
+  <meta property="og:description" content="Selected full-stack projects and 324-hour BSCS practicum logbook at Raicom LLC (Tandag City) for NEMSU.">
+  <meta property="og:image" content="assets/images/certificate_completion.jpg">
+
   <link rel="icon" type="image/jpeg" href="assets/images/nemsu_logo.jpeg">
-  
-  <!-- Google Fonts -->
+
+  <!-- Google Fonts: Newsreader (display serif), Instrument Sans (body), JetBrains Mono (metadata) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=3">
-</head>
-<body class="dark-theme">
-  <!-- Ambient background glow blobs -->
-  <div class="glow-orb glow-orb-1" aria-hidden="true"></div>
-  <div class="glow-orb glow-orb-2" aria-hidden="true"></div>
-  <div class="glow-orb glow-orb-3" aria-hidden="true"></div>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 
-  <!-- Navigation -->
+  <!-- Progressive-enhancement flag so scroll reveals only hide content when JS runs -->
+  <script>document.documentElement.classList.add('has-js');</script>
+
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
   <header class="site-header" id="site-header">
-    <div class="nav-container">
-      <a href="#hero" class="brand-logo" id="nav-brand-logo">
-        <img src="assets/images/nemsu_logo.jpeg" alt="NEMSU Seal" class="brand-nemsu-seal">
-        <span class="logo-terminal-symbol">&gt;_</span>
-        <span class="logo-name">K1EZY<span class="accent-dot">.</span>DEV</span>
-        <span class="badge-status">● NEMSU 324h</span>
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Kieser Loren — Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Kieser Loren</span>
       </a>
 
-      <nav class="desktop-nav" id="desktop-nav" aria-label="Main Navigation">
-        <a href="#overview" class="nav-link">Overview</a>
-        <a href="#journal" class="nav-link">Weekly Journal</a>
-        <a href="#terminal" class="nav-link">CLI Shell</a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="#projects" class="nav-link">Projects</a>
-        <a href="#gallery" class="nav-link">Documentation</a>
+        <a href="#journal" class="nav-link">Logbook</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
         <a href="#evaluation" class="nav-link">Evaluation</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="btn btn-theme-toggle" id="btn-theme-toggle" title="Toggle NEMSU Theme (Midnight Academic / Daylight Campus)" aria-label="Toggle theme">
-          <span class="theme-icon">🎓</span>
-          <span class="theme-toggle-label">Midnight Academic</span>
-        </button>
-        <button class="btn btn-secondary btn-sm" id="btn-copy-link" title="Copy Blogsite Link">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          <span class="btn-text">Share Link</span>
-        </button>
-        <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="btn-github-profile">
-          <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          <span class="btn-text">GitHub</span>
+        <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer" class="nav-github">
+          <span>GitHub</span>
+          <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
         </a>
-        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu">
-          <span></span><span></span><span></span>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
         </button>
       </div>
     </div>
 
+    <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
     <!-- Mobile Drawer -->
-    <div class="mobile-drawer" id="mobile-drawer">
-      <nav class="mobile-nav">
-        <a href="#overview" class="mobile-nav-link">Overview</a>
-        <a href="#journal" class="mobile-nav-link">Weekly Journal</a>
-        <a href="#terminal" class="mobile-nav-link">CLI Shell</a>
-        <a href="#projects" class="mobile-nav-link">Projects</a>
-        <a href="#gallery" class="mobile-nav-link">Documentation</a>
-        <a href="#evaluation" class="mobile-nav-link">Evaluation</a>
-        <div class="mobile-nav-buttons">
-          <button class="btn btn-secondary btn-block" id="btn-mobile-theme-toggle">🎓 Toggle NEMSU Theme</button>
-          <button class="btn btn-secondary btn-block" id="btn-mobile-share">Copy Blogsite Link</button>
-          <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">GitHub Profile (@K1ezy)</a>
-        </div>
-      </nav>
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#journal" class="mobile-nav-link">Logbook</a>
+          <a href="#gallery" class="mobile-nav-link">Gallery</a>
+          <a href="#evaluation" class="mobile-nav-link">Evaluation</a>
+          <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer" class="mobile-nav-link mobile-nav-ext">
+            <span>GitHub (@K1ezy)</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-eyebrow">
-            <span class="pill-tag pill-nemsu"><span class="pulse-dot"></span> North Eastern Mindanao State University</span>
-            <span class="pill-tag pill-gold">Raicom LLC Practicum</span>
-            <span class="pill-tag pill-glass">BSCS Batch 2026</span>
-          </div>
-
-          <h1 class="hero-title">
-            324 Hours of Code, Systems &amp; <span class="gradient-text">Software Engineering</span>
-          </h1>
-
-          <p class="hero-lead">
-            The narrative engineering blogsite of <strong>Kieser Leandro Y. Loren</strong> chronicling my 
-            On-the-Job Training journey as a Full-Stack Web Development Trainee at <strong>RAICOM LLC</strong> 
-            (Kairos Coffee 2nd Floor, Tandag City) for <strong>North Eastern Mindanao State University (NEMSU)</strong>.
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-body">
+          <p class="eyebrow" data-hero-reveal>
+            <span>Full-Stack Web Developer</span>
+            <span class="eyebrow-sep" aria-hidden="true"></span>
+            <span>BSCS Practicum 2026</span>
           </p>
 
-          <!-- Official NEMSU Visual Identity Values Bar -->
-          <div class="nemsu-values-strip">
-            <div class="values-label">NEMSU CORE VALUES:</div>
-            <div class="values-items">
-              <span class="val-item val-blue" title="Excellence"><span class="val-dot"></span> Excellence</span>
-              <span class="val-item val-white" title="Integrity"><span class="val-dot"></span> Integrity</span>
-              <span class="val-item val-gold" title="Optimism"><span class="val-dot"></span> Optimism</span>
-              <span class="val-item val-green" title="Sustainability"><span class="val-dot"></span> Sustainability</span>
-              <span class="val-item val-maroon" title="Service"><span class="val-dot"></span> Service</span>
-            </div>
-          </div>
+          <h1 class="hero-title" data-hero-reveal>
+            Building grounded web systems &amp; <em>local AI tools.</em>
+          </h1>
 
-          <div class="hero-meta-badges">
-            <div class="meta-item">
-              <span class="meta-label">Host Agency</span>
-              <span class="meta-value">Raicom LLC (Philippines Operation)</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Supervisor</span>
-              <span class="meta-value">Enrico Emil Dela Rosa (CEO &amp; Software Eng.)</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Training Period</span>
-              <span class="meta-value">June 17 – August 21, 2026</span>
-            </div>
-          </div>
+          <p class="hero-lead" data-hero-reveal>
+            I’m <strong>Kieser Leandro Y. Loren</strong>, a Computer Science student at North Eastern Mindanao State University (NEMSU). This portfolio brings together the repositories, weekly logbook, and verification records from my 324-hour on-the-job training at <strong>Raicom LLC</strong> in Tandag City (June 18 – August 21, 2026).
+          </p>
 
-          <div class="hero-cta-group">
-            <a href="#journal" class="btn btn-primary btn-lg" id="btn-explore-journal">
-              <span>Explore Weekly Journal</span>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          <div class="hero-actions" data-hero-reveal>
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg class="icon icon-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            <button class="btn btn-glass btn-lg" id="btn-view-certificate">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            <button type="button" class="btn btn-secondary" id="btn-view-certificate">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
               <span>View Certificate</span>
             </button>
-            <a href="#terminal" class="btn btn-outline btn-lg" id="btn-quick-terminal">
-              <span>&gt;_ Interactive Shell</span>
-            </a>
           </div>
         </div>
 
-        <div class="hero-card-col">
-          <div class="profile-card glass-card">
-            <div class="card-glow-header">
-              <div class="avatar-wrapper">
-                <img src="assets/images/nemsu_logo.jpeg" alt="NEMSU University Seal" class="profile-avatar">
-                <span class="online-indicator" title="OJT Completed &amp; Verified">✓</span>
-              </div>
-              <div class="profile-header-info">
-                <h2 class="profile-name">Kieser Leandro Y. Loren</h2>
-                <p class="profile-role">Full-Stack Web Dev Trainee</p>
-                <p class="profile-institution">North Eastern Mindanao State Univ.</p>
-              </div>
-            </div>
+        <!-- Single Verified Key Facts Ledger -->
+        <dl class="facts-ledger" id="overview" data-hero-reveal>
+          <div class="fact-cell">
+            <dt class="fact-label">Hours Rendered</dt>
+            <dd class="fact-value">
+              <span class="fact-num" data-counter="324" data-decimals="0">324</span>
+              <span class="fact-unit">hrs</span>
+            </dd>
+            <dd class="fact-note">NEMSU &amp; Raicom LLC</dd>
+          </div>
+          <div class="fact-cell">
+            <dt class="fact-label">Training Span</dt>
+            <dd class="fact-value">
+              <span class="fact-num" data-counter="7" data-decimals="0">7</span>
+              <span class="fact-unit">wks</span>
+            </dd>
+            <dd class="fact-note">On-site · Tandag City</dd>
+          </div>
+          <div class="fact-cell">
+            <dt class="fact-label">Repositories</dt>
+            <dd class="fact-value">
+              <span class="fact-num" data-counter="7" data-decimals="0">7</span>
+              <span class="fact-unit">public</span>
+            </dd>
+            <dd class="fact-note">Published on GitHub</dd>
+          </div>
+          <div class="fact-cell">
+            <dt class="fact-label">Evaluation</dt>
+            <dd class="fact-value">
+              <span class="fact-num" data-counter="5.0" data-decimals="1">5.0</span>
+              <span class="fact-unit">/ 5.0</span>
+            </dd>
+            <dd class="fact-note">19 / 19 indicators</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-            <div class="card-divider"></div>
+    <!-- 01. Selected Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index">01 — Repositories</span>
+          <h2 class="section-title">Selected <em>Projects</em></h2>
+          <p class="section-desc">
+            Full-stack systems, backend APIs, containerized databases, and retrieval-augmented tools built during and alongside the practicum.
+          </p>
+        </div>
 
-            <div class="profile-quick-stats">
-              <div class="stat-mini">
-                <span class="stat-mini-val">324h</span>
-                <span class="stat-mini-label">Hours Logged</span>
+        <!-- Featured Pair -->
+        <div class="projects-featured">
+          <article class="project-card project-card--featured" data-reveal>
+            <div class="project-top">
+              <div class="project-meta-row">
+                <span class="project-kicker">Full-Stack AI · Cloud RAG</span>
+                <span class="project-badge">Featured</span>
               </div>
-              <div class="stat-mini">
-                <span class="stat-mini-val">7+</span>
-                <span class="stat-mini-label">Weeks of Code</span>
-              </div>
-              <div class="stat-mini">
-                <span class="stat-mini-val">5.0 / 5.0</span>
-                <span class="stat-mini-label">Evaluation</span>
-              </div>
-            </div>
-
-            <div class="card-footer-quote">
-              <div class="quote-icon">“</div>
-              <p class="quote-text">
-                From the foundational HTML tags to containerized MySQL backends, REST APIs, and modern RAG pipelines.
+              <h3 class="project-title">Tech-Echo (TSH) — Sustainability Hub</h3>
+              <p class="project-desc">
+                Hardware repair web platform backed by a RAG pipeline restricted to 100+ verified iFixit manuals to prevent unsupported answers. Uses semantic vector search via <code>pgvector</code> to guide users through step-by-step physical repairs.
               </p>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Metrics Strip -->
-    <section class="metrics-section" id="overview">
-      <div class="container">
-        <div class="metrics-grid">
-          <div class="metric-card glass-card">
-            <div class="metric-icon-box">⏱️</div>
-            <div class="metric-number-wrapper">
-              <span class="metric-number" data-target="324">324</span>
-              <span class="metric-unit">Hours</span>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Next.js</li>
+                <li>Supabase</li>
+                <li>pgvector</li>
+                <li>Gemini 2.5 Flash</li>
+                <li>iFixit API</li>
+              </ul>
+              <a href="https://github.com/K1ezy/TECH-ECHO-TSH-" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
             </div>
-            <p class="metric-desc">Civil Service Form 48 DTR rendered across June, July, and August 2026.</p>
-          </div>
+          </article>
 
-          <div class="metric-card glass-card">
-            <div class="metric-icon-box">📅</div>
-            <div class="metric-number-wrapper">
-              <span class="metric-number" data-target="7">7</span>
-              <span class="metric-unit">Weeks</span>
-            </div>
-            <p class="metric-desc">Structured learning modules, hands-on workshops, and system deliverables.</p>
-          </div>
-
-          <div class="metric-card glass-card">
-            <div class="metric-icon-box">👥</div>
-            <div class="metric-number-wrapper">
-              <span class="metric-number" data-target="11">11</span>
-              <span class="metric-unit">Co-Trainees</span>
-            </div>
-            <p class="metric-desc">Collaborative developer cohort deployed at Raicom Philippines Operation.</p>
-          </div>
-
-          <div class="metric-card glass-card">
-            <div class="metric-icon-box">🚀</div>
-            <div class="metric-number-wrapper">
-              <span class="metric-number" data-target="8">8</span>
-              <span class="metric-unit">Repositories</span>
-            </div>
-            <p class="metric-desc">Production codebases, APIs, database schemas, and hardware-integrated apps.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive Terminal Section -->
-    <section class="terminal-section" id="terminal">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-badge">INTERACTIVE CLI</span>
-          <h2 class="section-title">Explore Via the <span class="gradient-text">Interactive Terminal</span></h2>
-          <p class="section-subtitle">Type commands or click quick action buttons below to query my OJT logs, skills, repositories, and completion records.</p>
-        </div>
-
-        <div class="terminal-wrapper glass-card">
-          <div class="terminal-header">
-            <div class="terminal-dots">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-yellow"></span>
-              <span class="dot dot-green"></span>
-            </div>
-            <div class="terminal-title">kieser@raicom-ojt: ~/journey-logs</div>
-            <div class="terminal-tools">bash 5.2</div>
-          </div>
-
-          <div class="terminal-body" id="terminal-screen" tabindex="0" role="region" aria-label="Terminal output">
-            <div class="terminal-output" id="terminal-output">
-              <div class="terminal-line banner-line">========================================================</div>
-              <div class="terminal-line banner-line">KIESER LEANDRO Y. LOREN — OJT CLI SHELL (RAICOM LLC × NEMSU)</div>
-              <div class="terminal-line">Type <span class="cmd-highlight">help</span> to view available commands, or click any prompt pill below.</div>
-              <div class="terminal-line banner-line">========================================================</div>
-            </div>
-
-            <div class="terminal-input-row">
-              <span class="terminal-prompt">kieser@nemsu-raicom:~$</span>
-              <input type="text" id="terminal-input" class="terminal-input" placeholder="try typing 'whoami', 'nemsu', 'skills', 'projects', or 'cert'..." autocomplete="off" spellcheck="false">
-            </div>
-          </div>
-
-          <div class="terminal-quick-pills">
-            <span class="quick-pills-label">Quick Commands:</span>
-            <button class="pill-btn" data-cmd="whoami">whoami</button>
-            <button class="pill-btn pill-btn-gold" data-cmd="nemsu">nemsu</button>
-            <button class="pill-btn" data-cmd="skills">skills</button>
-            <button class="pill-btn" data-cmd="projects">projects</button>
-            <button class="pill-btn" data-cmd="libre" style="color: #c084fc; border-color: rgba(168, 85, 247, 0.35);">libre</button>
-            <button class="pill-btn" data-cmd="weeks">weeks</button>
-            <button class="pill-btn" data-cmd="cert">cert</button>
-            <button class="pill-btn" data-cmd="eval">eval</button>
-            <button class="pill-btn" data-cmd="clear">clear</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Weekly Accomplishment Journal -->
-    <section class="journal-section" id="journal">
-      <div class="container">
-        <div class="section-header">
-          <div class="header-left">
-            <span class="section-badge">WEEKLY ACCOMPLISHMENT REPORTS</span>
-            <h2 class="section-title">The Apprenticeship <span class="gradient-text">Logbook</span></h2>
-            <p class="section-subtitle">A chronological record of weekly milestones, workshops, freeCodeCamp modules, system architecture, and team sessions.</p>
-          </div>
-
-          <div class="journal-filter-pills" id="journal-filters">
-            <button class="filter-pill active" data-filter="all">All Weeks</button>
-            <button class="filter-pill" data-filter="html">HTML &amp; Semantic</button>
-            <button class="filter-pill" data-filter="css">CSS &amp; UI/UX</button>
-            <button class="filter-pill" data-filter="git">Git &amp; Workflow</button>
-            <button class="filter-pill" data-filter="backend">Docker &amp; MySQL</button>
-            <button class="filter-pill" data-filter="fullstack">Full-Stack &amp; RAG</button>
-          </div>
-        </div>
-
-        <div class="timeline-container">
-          <!-- Week 1 -->
-          <article class="timeline-item" data-category="html">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 1</span>
-                  <span class="badge-date">June 26 – July 2, 2026</span>
-                  <span class="badge-tag tag-html">HTML Fundamentals</span>
-                </div>
-                <h3 class="entry-title">Orientation, Boilerplates &amp; Web Semantics</h3>
+          <article class="project-card project-card--featured" data-reveal data-delay="90">
+            <div class="project-top">
+              <div class="project-meta-row">
+                <span class="project-kicker">Offline AI · Local RAG</span>
+                <span class="project-badge">Featured</span>
               </div>
-              <p class="entry-summary">
-                Reported on-site at Kairos Coffee 2nd Floor for official internship orientation and onboarding. 
-                Engaged in self-paced modern front-end curriculum via freeCodeCamp. Built structured web pages 
-                focusing on clean HTML boilerplate, SEO meta tags, Open Graph protocols, and SVG graphics.
+              <h3 class="project-title">Libre-Library</h3>
+              <p class="project-desc">
+                Offline-first digital library powered by local Retrieval-Augmented Generation. Pairs persistent <code>ChromaDB</code> vector storage with <code>Ollama</code> embeddings (<code>nomic-embed-text</code>) for semantic search across PDF and EPUB books, plus a built-in reader, local Q&amp;A (<code>granite3.1-moe</code>), study planner, and notes.
               </p>
-              
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Labs:</h4>
-                <ul class="accomplishment-list">
+            </div>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>ChromaDB</li>
+                <li>Ollama</li>
+                <li>nomic-embed-text</li>
+                <li>granite3.1-moe</li>
+                <li>PyPDF</li>
+              </ul>
+              <a href="https://github.com/K1ezy/Kieser-s-Libre-Library" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Core 5 Repositories (balanced 6-col editorial grid: 3 on row 1, 2 on row 2) -->
+        <div class="projects-grid">
+          <article class="project-card" data-reveal>
+            <div class="project-top">
+              <span class="project-kicker">Frontend OOP · Manufacturing</span>
+              <h3 class="project-title">Inventory-Tracker-Activity-v1.1</h3>
+              <p class="project-desc">
+                Vanilla JavaScript CRUD application tracking 3D-printed keychain inventory, production queues, and material costs with ES6 classes and direct DOM updates.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>JavaScript ES6</li>
+                <li>OOP Classes</li>
+                <li>DOM API</li>
+                <li>3D Printing</li>
+              </ul>
+              <a href="https://github.com/K1ezy/Inventory-Tracker-Activity-v1.1" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal data-delay="70">
+            <div class="project-top">
+              <span class="project-kicker">Database · Containerization</span>
+              <h3 class="project-title">sql-activity2-ojt-store</h3>
+              <p class="project-desc">
+                Dockerized MySQL relational schema for an e-commerce store (<code>ojt_store</code>) featuring CRUD stored procedures, multi-table joins, sales aggregations, and automated dump scripts.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Docker</li>
+                <li>MySQL 8.0</li>
+                <li>Relational Design</li>
+                <li>SQL</li>
+              </ul>
+              <a href="https://github.com/K1ezy/sql-activity2-ojt-store" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal data-delay="140">
+            <div class="project-top">
+              <span class="project-kicker">Backend · REST API</span>
+              <h3 class="project-title">task-api</h3>
+              <p class="project-desc">
+                Node.js and Express task CRUD API connected to an isolated Dockerized MySQL container, covering route validation, error-handling middleware, and JSON serialization.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>REST API</li>
+                <li>Docker MySQL</li>
+              </ul>
+              <a href="https://github.com/K1ezy/task-api" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--wide" data-reveal>
+            <div class="project-top">
+              <span class="project-kicker">Backend · Storage</span>
+              <h3 class="project-title">docker-mysql-notes-backend</h3>
+              <p class="project-desc">
+                Database architecture and Node.js connection testing suite for note-taking applications, demonstrating connection pooling, schema migrations, and parameterized queries.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Node.js</li>
+                <li>Docker</li>
+                <li>MySQL</li>
+                <li>Connection Pooling</li>
+              </ul>
+              <a href="https://github.com/K1ezy/docker-mysql-notes-backend" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-card--wide" data-reveal data-delay="70">
+            <div class="project-top">
+              <span class="project-kicker">Frontend · Async API</span>
+              <h3 class="project-title">Activity-fifa-2026-api-dashboard</h3>
+              <p class="project-desc">
+                Responsive web dashboard that fetches and displays opening group-stage matches for the 2026 FIFA World Cup using asynchronous JavaScript, the Fetch API, and error boundaries.
+              </p>
+            </div>
+            <div class="project-bottom">
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Async/Await</li>
+                <li>Fetch API</li>
+                <li>Responsive CSS</li>
+              </ul>
+              <a href="https://github.com/K1ezy/Activity-fifa-2026-api-dashboard" target="_blank" rel="noopener noreferrer" class="repo-link">
+                <span>View repository</span>
+                <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Compact 4-Group Technical Stack Strip -->
+        <div class="stack-strip" data-reveal aria-label="Technical stack overview">
+          <div class="stack-group">
+            <h3 class="stack-heading">Frontend</h3>
+            <p class="stack-items">HTML5, Modern CSS (Grid, Flexbox, Cascade), JavaScript (ES6+), React, Next.js</p>
+          </div>
+          <div class="stack-group">
+            <h3 class="stack-heading">Backend &amp; Data</h3>
+            <p class="stack-items">Node.js, Express, REST APIs, MySQL 8.0, Supabase PostgreSQL, pgvector, Docker</p>
+          </div>
+          <div class="stack-group">
+            <h3 class="stack-heading">AI &amp; Local RAG</h3>
+            <p class="stack-items">ChromaDB, Ollama (granite3.1-moe, nomic-embed-text), Gemini 2.5 Flash, Semantic Search</p>
+          </div>
+          <div class="stack-group">
+            <h3 class="stack-heading">Workflow &amp; Hardware</h3>
+            <p class="stack-items">Git (branching, rebase, cherry-pick), GitHub, Fusion 360, Bambu Studio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Weekly Logbook -->
+    <section class="section section--tinted" id="journal">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-index">02 — Practicum Record</span>
+          <h2 class="section-title">Weekly <em>Logbook</em></h2>
+          <p class="section-desc">
+            Chronological milestones across seven documented weeks at Raicom LLC (Kairos Coffee 2nd Floor, Pimentel St., Brgy. Telaje, Tandag City).
+          </p>
+        </div>
+
+        <div class="logbook-controls" data-reveal>
+          <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter logbook by discipline">
+            <span class="filter-indicator" id="filter-indicator" aria-hidden="true"></span>
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All <span class="tab-count">7</span></button>
+            <button type="button" class="filter-tab" data-filter="frontend" aria-pressed="false">Frontend <span class="tab-count">4</span></button>
+            <button type="button" class="filter-tab" data-filter="git" aria-pressed="false">Git <span class="tab-count">1</span></button>
+            <button type="button" class="filter-tab" data-filter="backend" aria-pressed="false">Backend <span class="tab-count">1</span></button>
+            <button type="button" class="filter-tab" data-filter="capstone" aria-pressed="false">Capstone <span class="tab-count">1</span></button>
+          </div>
+
+          <button type="button" class="expand-all-btn" id="btn-expand-all" aria-pressed="false">
+            <span class="expand-all-label">Expand all</span>
+          </button>
+        </div>
+
+        <p class="sr-only" id="logbook-status" aria-live="polite"></p>
+
+        <div class="logbook-list" id="logbook-list">
+          <!-- Week 1 (open by default) -->
+          <article class="week-row is-open" data-category="frontend" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="true" aria-controls="week-panel-1" id="week-btn-1">
+                <span class="week-num">W01</span>
+                <span class="week-main">
+                  <span class="week-title">Orientation, Boilerplates &amp; Web Semantics</span>
+                  <span class="week-meta">June 26 – July 2, 2026 <span aria-hidden="true">·</span> HTML Fundamentals</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-1" role="region" aria-labelledby="week-btn-1">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Completed on-site internship orientation and onboarding, then began the self-paced front-end curriculum on freeCodeCamp. Built structured documents emphasizing clean HTML boilerplate, SEO metadata, Open Graph tags, and inline SVG graphics.
+                </p>
+                <ul class="week-bullets">
                   <li><strong>Cat Photo App &amp; Bookstore Page:</strong> Nested element hierarchies, link targets, and media formatting.</li>
-                  <li><strong>Camperbot Profile &amp; Pet Adoption Page:</strong> Semantic tagging, navigation bars, and accessible image alt texts.</li>
-                  <li><strong>Multimedia &amp; iFrames:</strong> Embedded audio/video players, YouTube iframes, and responsive travel agency pages.</li>
-                  <li><strong>Recipe Page Project:</strong> Culminating HTML assessment demonstrating ordered/unordered recipes, ingredient lists, and semantic headers.</li>
+                  <li><strong>Camperbot Profile &amp; Pet Adoption Page:</strong> Semantic tagging, navigation landmarks, and descriptive image alt text.</li>
+                  <li><strong>Multimedia &amp; iFrames:</strong> Embedded audio and video players, YouTube iframes, and responsive travel pages.</li>
+                  <li><strong>Recipe Page Project:</strong> HTML assessment covering ordered and unordered lists, ingredient sections, and semantic headers.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 40 Hours Logged</span>
-                <span class="office-location">📍 Kairos Coffee 2nd Floor, Tandag City</span>
               </div>
             </div>
           </article>
 
           <!-- Week 2 -->
-          <article class="timeline-item" data-category="html">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 2</span>
-                  <span class="badge-date">July 3 – July 9, 2026</span>
-                  <span class="badge-tag tag-html">Semantic HTML &amp; Media</span>
-                </div>
-                <h3 class="entry-title">HTML Video/Music Players &amp; Semantic Tagging</h3>
-              </div>
-              <p class="entry-summary">
-                Deep-dived into proper document structure and nuanced semantic tagging. Built dedicated multimedia 
-                portals and worked on SVG icons, iframe elements, and browser compatibility principles.
-              </p>
-
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Labs:</h4>
-                <ul class="accomplishment-list">
-                  <li><strong>HTML Video &amp; Music Player Workshop:</strong> Implemented accessible media playback controls, captions, and fallback sources.</li>
-                  <li><strong>Heart Icon Lab:</strong> Created vector SVG iconography directly within HTML without external image assets.</li>
+          <article class="week-row" data-category="frontend" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="false" aria-controls="week-panel-2" id="week-btn-2">
+                <span class="week-num">W02</span>
+                <span class="week-main">
+                  <span class="week-title">HTML Video/Music Players &amp; Semantic Tagging</span>
+                  <span class="week-meta">July 3 – July 9, 2026 <span aria-hidden="true">·</span> Semantic HTML &amp; Media</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-2" role="region" aria-labelledby="week-btn-2">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Focused on document structure and semantic elements. Built dedicated multimedia pages while practicing inline vector graphics, iframe embeds, and cross-browser rendering behavior.
+                </p>
+                <ul class="week-bullets">
+                  <li><strong>HTML Video &amp; Music Player Workshop:</strong> Implemented accessible playback controls, captions, and fallback media sources.</li>
+                  <li><strong>Heart Icon Lab:</strong> Authored vector SVG icons directly in HTML without external image files.</li>
                   <li><strong>Nuanced Semantic Tags:</strong> Practical usage of <code>&lt;time&gt;</code>, <code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>, <code>&lt;mark&gt;</code>, and <code>&lt;article&gt;</code>.</li>
-                  <li><strong>Browser Compatibility Review:</strong> Studied rendering engines across major browsers (Chromium, Gecko, WebKit).</li>
+                  <li><strong>Browser Compatibility Review:</strong> Compared rendering behavior across Chromium, Gecko, and WebKit engines.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 48 Hours Logged</span>
-                <span class="office-location">📍 Raicom – Philippines Operation</span>
               </div>
             </div>
           </article>
 
           <!-- Week 3 -->
-          <article class="timeline-item" data-category="git">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 3</span>
-                  <span class="badge-date">July 10 – July 16, 2026</span>
-                  <span class="badge-tag tag-git">Forms &amp; Git Branching</span>
-                </div>
-                <h3 class="entry-title">Complex Forms, Tables &amp; Advanced Git Tree Control</h3>
-              </div>
-              <p class="entry-summary">
-                Completed the intensive 53-step "Forms and Tables" curriculum on freeCodeCamp, directly preparing 
-                for building the 3D Print Order Customer Portal. Mastered non-linear Git workflows on LearnGitBranching.
-              </p>
-
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Labs:</h4>
-                <ul class="accomplishment-list">
-                  <li><strong>Hotel Feedback Form &amp; Final Exams Table:</strong> Input validation, fieldsets, labels, textareas, and complex cell spans (<code>rowspan</code>/<code>colspan</code>).</li>
-                  <li><strong>Book Catalog Table:</strong> Formatted structured tabular data, ready for backend database integration.</li>
-                  <li><strong>Build a Survey Form Project:</strong> Certified assessment submission verifying responsive form UX.</li>
-                  <li><strong>Advanced Git Branching:</strong> Mastered detaching HEAD, cherry-picking commits, interactive rebasing (<code>git rebase -i</code>), and remote push/pull tracking.</li>
+          <article class="week-row" data-category="git" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="false" aria-controls="week-panel-3" id="week-btn-3">
+                <span class="week-num">W03</span>
+                <span class="week-main">
+                  <span class="week-title">Complex Forms, Tables &amp; Git Branching</span>
+                  <span class="week-meta">July 10 – July 16, 2026 <span aria-hidden="true">·</span> Forms &amp; Version Control</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-3" role="region" aria-labelledby="week-btn-3">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Completed the 53-step Forms and Tables module on freeCodeCamp in preparation for the 3D-print order portal, alongside non-linear Git workflows on LearnGitBranching.
+                </p>
+                <ul class="week-bullets">
+                  <li><strong>Hotel Feedback Form &amp; Final Exams Table:</strong> Input validation, fieldsets, explicit labels, textareas, and <code>rowspan</code>/<code>colspan</code> structures.</li>
+                  <li><strong>Book Catalog Table:</strong> Structured tabular markup shaped for backend database mapping.</li>
+                  <li><strong>Survey Form Project:</strong> Submitted assessment demonstrating accessible, responsive form layout.</li>
+                  <li><strong>Advanced Git Branching:</strong> Practiced detached <code>HEAD</code>, cherry-picking, interactive rebase (<code>git rebase -i</code>), and remote tracking branches.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 48 Hours Logged</span>
-                <span class="office-location">📍 Kairos Coffee 2nd Floor</span>
               </div>
             </div>
           </article>
 
           <!-- Week 4 -->
-          <article class="timeline-item" data-category="css">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 4</span>
-                  <span class="badge-date">July 17 – July 23, 2026</span>
-                  <span class="badge-tag tag-css">CSS Mastery &amp; UI/UX</span>
-                </div>
-                <h3 class="entry-title">CSS Specificity, The Cascade &amp; Responsive Layouts</h3>
-              </div>
-              <p class="entry-summary">
-                Worked through all 122 steps of the Basic CSS curriculum on freeCodeCamp. Mastered CSS specificity 
-                calculations, inheritance rules, pseudo-classes, and UI/UX design theories.
-              </p>
-
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Labs:</h4>
-                <ul class="accomplishment-list">
-                  <li><strong>Cafe Menu &amp; Business Card:</strong> Box model precision, borders, margins, padding, and subtle shadows.</li>
-                  <li><strong>Stylized To-Do List &amp; Blog Post Card:</strong> Clean modern typography, visual hierarchy, and card container aesthetics.</li>
-                  <li><strong>UI/UX Design Theory:</strong> User-centered design principles, relative vs. absolute units (<code>rem</code>, <code>em</code>, <code>ch</code>, <code>vw</code>), and responsive breakpoints.</li>
-                  <li><strong>Pseudo-Classes &amp; Interactive States:</strong> Styled hover, active, focus-visible, and checked states for Greeting Cards and Job Applications.</li>
+          <article class="week-row" data-category="frontend" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="false" aria-controls="week-panel-4" id="week-btn-4">
+                <span class="week-num">W04</span>
+                <span class="week-main">
+                  <span class="week-title">CSS Specificity, Cascade &amp; Responsive Layouts</span>
+                  <span class="week-meta">July 17 – July 23, 2026 <span aria-hidden="true">·</span> CSS &amp; Layout</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-4" role="region" aria-labelledby="week-btn-4">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Worked through all 122 steps of the Basic CSS curriculum on freeCodeCamp, covering specificity calculations, inheritance, pseudo-classes, and practical layout principles.
+                </p>
+                <ul class="week-bullets">
+                  <li><strong>Cafe Menu &amp; Business Card:</strong> Box model sizing, spacing, borders, and subtle elevation.</li>
+                  <li><strong>To-Do List &amp; Blog Post Card:</strong> Typographic hierarchy, readable spacing, and card composition.</li>
+                  <li><strong>Responsive Units &amp; UI Theory:</strong> Relative vs. absolute sizing (<code>rem</code>, <code>em</code>, <code>ch</code>, <code>vw</code>) and responsive breakpoints.</li>
+                  <li><strong>Interactive States:</strong> Styled hover, active, <code>focus-visible</code>, and checked states across cards and form layouts.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 48 Hours Logged</span>
-                <span class="office-location">📍 Kairos Coffee 2nd Floor</span>
               </div>
             </div>
           </article>
 
           <!-- Week 5 -->
-          <article class="timeline-item" data-category="css">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 5</span>
-                  <span class="badge-date">July 24 – July 30, 2026</span>
-                  <span class="badge-tag tag-js">CSS Colors to JavaScript</span>
-                </div>
-                <h3 class="entry-title">Color Systems &amp; JavaScript Programming</h3>
-              </div>
-              <p class="entry-summary">
-                Deep dive into RGB, Hex, and HSL color models, followed by a direct transition to core JavaScript 
-                upon mentor instruction. Built interactive components and established strict debugging practices.
-              </p>
-
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Labs:</h4>
-                <ul class="accomplishment-list">
-                  <li><strong>CSS Color Systems:</strong> Designed a Set of Colored Markers and Colored Boxes utilizing subtle gradients, hex opacity, and color harmony.</li>
-                  <li><strong>JavaScript Fundamentals:</strong> Mastered primitive data types, <code>let</code> vs <code>const</code> scoping rules, and variable naming conventions.</li>
-                  <li><strong>String Manipulation &amp; Immutability:</strong> Template literals, concatenation methods, and string index slicing.</li>
-                  <li><strong>Foundational Debugging:</strong> Leveraged <code>console.log</code>, browser dev tools breakpoints, and runtime inspection to trace logic execution.</li>
+          <article class="week-row" data-category="frontend" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="false" aria-controls="week-panel-5" id="week-btn-5">
+                <span class="week-num">W05</span>
+                <span class="week-main">
+                  <span class="week-title">Color Systems &amp; JavaScript Fundamentals</span>
+                  <span class="week-meta">July 24 – July 30, 2026 <span aria-hidden="true">·</span> CSS Color to JS</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-5" role="region" aria-labelledby="week-btn-5">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Studied RGB, Hex, and HSL color models before transitioning directly into core JavaScript under supervisor guidance, focusing on clean scoping and browser debugging habits.
+                </p>
+                <ul class="week-bullets">
+                  <li><strong>CSS Color Systems:</strong> Built Colored Markers and Colored Boxes labs exploring opacity, contrast, and color harmony.</li>
+                  <li><strong>JavaScript Basics:</strong> Primitive types, <code>let</code> vs. <code>const</code> block scoping, and readable naming conventions.</li>
+                  <li><strong>Strings &amp; Immutability:</strong> Template literals, concatenation, and string slicing.</li>
+                  <li><strong>Debugging Workflow:</strong> Used browser DevTools breakpoints, runtime inspection, and targeted logging to trace execution.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 48 Hours Logged</span>
-                <span class="office-location">📍 Kairos Coffee 2nd Floor</span>
               </div>
             </div>
           </article>
 
           <!-- Week 6 -->
-          <article class="timeline-item" data-category="backend">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 6</span>
-                  <span class="badge-date">July 31 – August 7, 2026</span>
-                  <span class="badge-tag tag-backend">Docker &amp; MySQL</span>
-                </div>
-                <h3 class="entry-title">Relational Schemas, Docker Containers &amp; REST APIs</h3>
-              </div>
-              <p class="entry-summary">
-                Shifted to backend engineering. Configured containerized relational database architectures using Docker 
-                and MySQL, implemented REST APIs with Node.js/Express, and structured real-world e-commerce databases.
-              </p>
-
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Repositories:</h4>
-                <ul class="accomplishment-list">
-                  <li><strong>sql-activity2-ojt-store:</strong> Implemented Dockerized MySQL database for e-commerce with multi-table JOINs, aggregate analysis, and automated backup scripts.</li>
-                  <li><strong>task-api:</strong> RESTful Task CRUD API with Node.js &amp; Express, connected directly to a MySQL database container.</li>
-                  <li><strong>docker-mysql-notes-backend:</strong> Backend database architecture and connection pooling for CRUD note-taking UI.</li>
-                  <li><strong>Data Integrity &amp; Transactions:</strong> Foreign key constraints, indexing for performance, and atomic transactions.</li>
+          <article class="week-row" data-category="backend" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="false" aria-controls="week-panel-6" id="week-btn-6">
+                <span class="week-num">W06</span>
+                <span class="week-main">
+                  <span class="week-title">Relational Schemas, Docker &amp; REST APIs</span>
+                  <span class="week-meta">July 31 – August 7, 2026 <span aria-hidden="true">·</span> Backend &amp; MySQL</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-6" role="region" aria-labelledby="week-btn-6">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Shifted to backend work: running MySQL inside Docker containers, authoring relational schemas for an e-commerce store, and building Express REST APIs connected directly to containerized databases.
+                </p>
+                <ul class="week-bullets">
+                  <li><strong>sql-activity2-ojt-store:</strong> Dockerized MySQL database with multi-table joins, aggregate queries, and automated backup scripts.</li>
+                  <li><strong>task-api:</strong> RESTful Task CRUD API in Node.js and Express backed by a MySQL container.</li>
+                  <li><strong>docker-mysql-notes-backend:</strong> Backend schema setup and connection pooling for a CRUD note-taking app.</li>
+                  <li><strong>Data Integrity:</strong> Foreign key constraints, indexing, and atomic transactions.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 48 Hours Logged</span>
-                <span class="office-location">📍 Kairos Coffee &amp; Server Room</span>
               </div>
             </div>
           </article>
 
-          <!-- Week 7 & Beyond -->
-          <article class="timeline-item" data-category="fullstack">
-            <div class="timeline-marker">
-              <span class="marker-dot"></span>
-              <span class="marker-line"></span>
-            </div>
-            <div class="timeline-card glass-card">
-              <div class="card-top">
-                <div class="week-badge-row">
-                  <span class="badge-week">Week 7 &amp; Capstone</span>
-                  <span class="badge-date">August 8 – August 21, 2026</span>
-                  <span class="badge-tag tag-fullstack">Hardware &amp; RAG Capstone</span>
-                </div>
-                <h3 class="entry-title">3D Print Inventory System, AI RAG Platform &amp; Graduation</h3>
-              </div>
-              <p class="entry-summary">
-                Merged software and physical manufacturing. Built a Vanilla JS OOP Inventory Tracker for 3D printed products, 
-                presented the Tech-Echo TSH RAG sustainability platform, completed 324 hours, and received the official Certificate of Completion.
-              </p>
-
-              <div class="entry-details">
-                <h4 class="details-heading">Key Accomplishments &amp; Deliverables:</h4>
-                <ul class="accomplishment-list">
-                  <li><strong>Inventory-Tracker-Activity-v1.1:</strong> Vanilla JS CRUD app for 3D printed keychain inventory with OOP ES6 Classes and DOM manipulation.</li>
-                  <li><strong>Tech-Echo (TSH) Flagship Platform:</strong> Next.js + Supabase pgvector + Google Gemini 2.5 Flash RAG architecture eliminating hallucinations on hardware repair manuals.</li>
-                  <li><strong>Final Performance Evaluation:</strong> Evaluated by CEO Enrico Emil Dela Rosa with a 100% passing rating and supervisor commendations.</li>
-                  <li><strong>Official Awarding Ceremony:</strong> Conferred Certificate of Completion for 324 Hours rendered at Raicom LLC on August 21, 2026.</li>
+          <!-- Week 7 -->
+          <article class="week-row" data-category="capstone" data-reveal>
+            <h3 class="week-heading">
+              <button type="button" class="week-trigger" aria-expanded="false" aria-controls="week-panel-7" id="week-btn-7">
+                <span class="week-num">W07</span>
+                <span class="week-main">
+                  <span class="week-title">3D Print Inventory Tracker, RAG Platform &amp; Completion</span>
+                  <span class="week-meta">August 8 – August 21, 2026 <span aria-hidden="true">·</span> Capstone &amp; Awarding</span>
+                </span>
+                <span class="week-chevron" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="week-panel" id="week-panel-7" role="region" aria-labelledby="week-btn-7">
+              <div class="week-panel-inner">
+                <p class="week-summary">
+                  Wrapped up the 324-hour requirement by shipping an inventory tracker for 3D-printed items, presenting the Tech-Echo RAG platform, completing the final monitoring review, and receiving the Certificate of Completion.
+                </p>
+                <ul class="week-bullets">
+                  <li><strong>Inventory-Tracker-Activity-v1.1:</strong> Vanilla JS CRUD app for 3D-printed keychain inventory using ES6 classes and DOM updates.</li>
+                  <li><strong>Tech-Echo (TSH):</strong> Next.js, Supabase <code>pgvector</code>, and Gemini 2.5 Flash RAG assistant scoped to verified repair manuals.</li>
+                  <li><strong>Monitoring Review:</strong> Scored 5 / 5 across all 19 indicators on the NEMSU OJT Monitoring Form signed by Enrico Emil Dela Rosa.</li>
+                  <li><strong>Certificate Awarding:</strong> Awarded the official Certificate of Completion for 324 hours on August 21, 2026.</li>
                 </ul>
-              </div>
-
-              <div class="entry-footer">
-                <span class="logged-hours">⏱️ 48+ Hours Logged (324h Total)</span>
-                <span class="office-location">📍 Server Room &amp; Raicom Headquarters</span>
               </div>
             </div>
           </article>
@@ -574,376 +580,290 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="projects-section" id="projects">
+    <!-- 03. Documentation Gallery -->
+    <section class="section" id="gallery">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-badge">GITHUB CODEBASES</span>
-          <h2 class="section-title">Internship Projects &amp; <span class="gradient-text">Repositories</span></h2>
-          <p class="section-subtitle">Real codebases built during and alongside the OJT training period, available publicly on GitHub.</p>
+        <div class="section-head" data-reveal>
+          <span class="section-index">03 — Documentation</span>
+          <h2 class="section-title">Field <em>Gallery</em></h2>
+          <p class="section-desc">
+            Completion certificate and photographs from coding sessions, peer walkthroughs, and the awarding ceremony in Tandag City.
+          </p>
         </div>
 
-        <div class="projects-grid">
-          <!-- Tech Echo -->
-          <div class="project-card glass-card highlight-card">
-            <div class="card-featured-tag">★ Flagship Platform</div>
-            <div class="project-card-header">
-              <span class="project-category">Full-Stack AI / Cloud RAG</span>
-              <h3 class="project-title">Tech-Echo (TSH) — Sustainability Hub</h3>
-            </div>
-            <p class="project-desc">
-              Full-stack hardware repair platform using a local RAG pipeline to restrict AI chatbot responses exclusively 
-              to 100+ verified iFixit manuals, eliminating hallucinations. Features semantic vector search via pgvector to guide users through safe step-by-step physical repairs.
+        <!-- Featured Certificate (full aspect ratio, uncropped) -->
+        <article class="cert-feature" data-reveal>
+          <button
+            type="button"
+            class="cert-media gallery-trigger"
+            data-gallery-index="0"
+            data-src="assets/images/certificate_completion.jpg"
+            data-title="Certificate of Completion"
+            data-caption="Awarded to Kieser Leandro Y. Loren for 324 hours of On-the-Job Training at Raicom LLC, signed August 21, 2026 by Enrico Emil Dela Rosa."
+            aria-label="Inspect full Certificate of Completion"
+          >
+            <img src="assets/images/certificate_completion.jpg" alt="Official Certificate of Completion awarded to Kieser Leandro Y. Loren for 324 hours at Raicom LLC" width="1280" height="1012" loading="lazy">
+            <span class="photo-hint" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              <span>Inspect</span>
+            </span>
+          </button>
+
+          <div class="cert-details">
+            <span class="project-kicker">Verified Credential</span>
+            <h3 class="cert-title">Official Certificate of Completion</h3>
+            <p class="cert-copy">
+              Issued upon satisfactory completion of <strong>Three Hundred Twenty-Four (324) Hours</strong> of On-the-Job Training at <strong>Raicom LLC</strong>, Pimentel Street, Brgy. Telaje, Tandag City, Surigao del Sur.
             </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Next.js</span>
-              <span class="tech-tag">Supabase</span>
-              <span class="tech-tag">pgvector</span>
-              <span class="tech-tag">Gemini 2.5 Flash</span>
-              <span class="tech-tag">iFixit API</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/TECH-ECHO-TSH-" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
+            <dl class="cert-meta">
+              <div>
+                <dt>Conferred</dt>
+                <dd>August 21, 2026</dd>
+              </div>
+              <div>
+                <dt>Signatory</dt>
+                <dd>Enrico Emil Dela Rosa · Software Engineer</dd>
+              </div>
+            </dl>
+            <button type="button" class="repo-link" data-open-cert>
+              <span>Open full resolution</span>
+              <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </button>
           </div>
+        </article>
 
-          <!-- Libre Library -->
-          <div class="project-card glass-card highlight-card" style="border-color: rgba(168, 85, 247, 0.35); background: linear-gradient(165deg, rgba(28, 18, 48, 0.8) 0%, rgba(13, 10, 26, 0.85) 100%);">
-            <div class="card-featured-tag" style="background: rgba(168, 85, 247, 0.15); border-color: rgba(168, 85, 247, 0.3); color: #c084fc;">★ Flagship Platform</div>
-            <div class="project-card-header">
-              <span class="project-category" style="color: #c084fc;">Offline AI / Local RAG</span>
-              <h3 class="project-title">Libre-Library — Local RAG &amp; AI Digital Library</h3>
-            </div>
-            <p class="project-desc">
-              An offline-first, intelligent digital library platform powered by local Retrieval-Augmented Generation (RAG). 
-              Integrates persistent vector storage with ChromaDB and Ollama embeddings (<code>nomic-embed-text</code>) for zero-hallucination semantic search across PDF/EPUB books. Features an in-browser reader, local LLM Q&amp;A chatbot (<code>granite3.1-moe</code>), study task planner, and custom note-taking.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Local RAG</span>
-              <span class="tech-tag">ChromaDB</span>
-              <span class="tech-tag">Ollama</span>
-              <span class="tech-tag">nomic-embed</span>
-              <span class="tech-tag">granite3.1-moe</span>
-              <span class="tech-tag">PyPDF</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/Kieser-s-Libre-Library" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="background: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%); box-shadow: 0 4px 15px rgba(168, 85, 247, 0.35);">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- Inventory Tracker -->
-          <div class="project-card glass-card">
-            <div class="project-card-header">
-              <span class="project-category">Frontend OOP / Manufacturing</span>
-              <h3 class="project-title">Inventory-Tracker-Activity-v1.1</h3>
-            </div>
-            <p class="project-desc">
-              Vanilla JavaScript CRUD application designed specifically for tracking 3D printed keychain inventory, production 
-              queues, and material costs. Built with clean ES6 Classes and direct DOM manipulation.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">JavaScript (ES6)</span>
-              <span class="tech-tag">OOP Classes</span>
-              <span class="tech-tag">DOM Manipulation</span>
-              <span class="tech-tag">3D Printing</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/Inventory-Tracker-Activity-v1.1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- SQL OJT Store -->
-          <div class="project-card glass-card">
-            <div class="project-card-header">
-              <span class="project-category">Database / Containerization</span>
-              <h3 class="project-title">sql-activity2-ojt-store</h3>
-            </div>
-            <p class="project-desc">
-              Dockerized MySQL relational database implementation for an e-commerce platform (ojt_store). 
-              Features customized CRUD stored procedures, multi-table JOINs, sales aggregations, and automated backup dump scripts.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Docker</span>
-              <span class="tech-tag">MySQL 8.0</span>
-              <span class="tech-tag">Relational Design</span>
-              <span class="tech-tag">SQL Scripts</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/sql-activity2-ojt-store" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- Task API -->
-          <div class="project-card glass-card">
-            <div class="project-card-header">
-              <span class="project-category">Backend REST API</span>
-              <h3 class="project-title">task-api</h3>
-            </div>
-            <p class="project-desc">
-              Restful Task CRUD API built with Node.js and Express, integrated with an isolated MySQL database 
-              container in Docker. Handles route validation, error handling middleware, and JSON payload serialization.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Node.js</span>
-              <span class="tech-tag">Express.js</span>
-              <span class="tech-tag">RESTful API</span>
-              <span class="tech-tag">Docker MySQL</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/task-api" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- Docker MySQL Notes Backend -->
-          <div class="project-card glass-card">
-            <div class="project-card-header">
-              <span class="project-category">Architecture / Storage</span>
-              <h3 class="project-title">docker-mysql-notes-backend</h3>
-            </div>
-            <p class="project-desc">
-              Backend database architecture and Node.js connection testing suite for note-taking applications. 
-              Demonstrates connection pooling, schema migrations, and parameterized query execution.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">Node.js</span>
-              <span class="tech-tag">Docker</span>
-              <span class="tech-tag">MySQL</span>
-              <span class="tech-tag">Connection Pooling</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/docker-mysql-notes-backend" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- FIFA 2026 API Dashboard -->
-          <div class="project-card glass-card">
-            <div class="project-card-header">
-              <span class="project-category">Async Web App</span>
-              <h3 class="project-title">Activity-fifa-2026-api-dashboard</h3>
-            </div>
-            <p class="project-desc">
-              A modern, responsive web application that fetches and displays the opening group stage matches for 
-              the official 2026 FIFA World Cup, demonstrating asynchronous JavaScript Fetch API and error boundaries.
-            </p>
-            <div class="tech-tags">
-              <span class="tech-tag">JavaScript</span>
-              <span class="tech-tag">Async/Await</span>
-              <span class="tech-tag">Fetch API</span>
-              <span class="tech-tag">Responsive CSS</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/K1ezy/Activity-fifa-2026-api-dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-                <span>View Repository</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Documentation & Photo Gallery -->
-    <section class="gallery-section" id="gallery">
-      <div class="container">
-        <div class="section-header text-center">
-          <span class="section-badge">AUTHENTIC EVIDENCE</span>
-          <h2 class="section-title">Internship <span class="gradient-text">Documentation &amp; Gallery</span></h2>
-          <p class="section-subtitle">Real photographs captured during team development sessions at Kairos Coffee 2nd Floor, the Server Room, and the certificate awarding ceremony.</p>
-        </div>
-
+        <!-- Balanced 3 x 2 Grid (exact 4:3 matching native dimensions) -->
         <div class="gallery-grid">
-          <!-- Featured Certificate -->
-          <div class="gallery-item gallery-featured glass-card" data-img="assets/images/certificate_completion.jpg" data-caption="Official Certificate of Completion awarded to Kieser Leandro Y. Loren for 324 Hours rendered at RAICOM LLC, signed August 21, 2026 by Enrico Emil Dela Rosa.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/certificate_completion.jpg" alt="Official Certificate of Completion" loading="lazy">
-              <div class="gallery-overlay">
-                <span class="view-btn">🔍 View Full Certificate</span>
-              </div>
-            </div>
-            <div class="gallery-caption">
-              <h4>Official Certificate of Completion</h4>
-              <p>324 Hours of Full-Stack Web Development at RAICOM LLC • Signed August 21, 2026</p>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="gallery-card gallery-trigger"
+            data-gallery-index="1"
+            data-src="assets/images/award_1.jpg"
+            data-title="Server Room Ceremony"
+            data-caption="Presenting completion certificates with OJT Coordinator Virgilio F. Tuga Jr. and co-trainees outside the NEMSU Server Room."
+            data-reveal
+          >
+            <span class="gallery-frame">
+              <img src="assets/images/award_1.jpg" alt="Certificate presentation with OJT Coordinator and co-trainees outside the server room" width="600" height="448" loading="lazy">
+              <span class="photo-hint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              </span>
+            </span>
+            <span class="gallery-caption">
+              <span class="gallery-title">Server Room Ceremony</span>
+              <span class="gallery-sub">Certificate presentation with OJT Coordinator &amp; team.</span>
+            </span>
+          </button>
 
-          <!-- Award 1 -->
-          <div class="gallery-item glass-card" data-img="assets/images/award_1.jpg" data-caption="Presenting certificates with OJT Coordinator Virgilio F. Tuga Jr. and co-trainees outside the NEMSU Server Room.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/award_1.jpg" alt="Certificate Presentation at Server Room" loading="lazy">
-              <div class="gallery-overlay"><span class="view-btn">🔍 Expand</span></div>
-            </div>
-            <div class="gallery-caption">
-              <h4>Server Room Ceremony</h4>
-              <p>Presenting completion certificates with OJT Coordinator &amp; team.</p>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="gallery-card gallery-trigger"
+            data-gallery-index="2"
+            data-src="assets/images/session_1.jpg"
+            data-title="Collaborative Coding"
+            data-caption="Pair programming and code reviews among interns at Kairos Coffee 2nd Floor."
+            data-reveal
+            data-delay="60"
+          >
+            <span class="gallery-frame">
+              <img src="assets/images/session_1.jpg" alt="Interns pair programming during a coding session at Kairos Coffee" width="550" height="410" loading="lazy">
+              <span class="photo-hint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              </span>
+            </span>
+            <span class="gallery-caption">
+              <span class="gallery-title">Collaborative Coding</span>
+              <span class="gallery-sub">Debugging and pair programming at Kairos Coffee.</span>
+            </span>
+          </button>
 
-          <!-- Session 1 -->
-          <div class="gallery-item glass-card" data-img="assets/images/session_1.jpg" data-caption="Active pair programming and code reviews among interns at Kairos Coffee 2nd Floor.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/session_1.jpg" alt="Interns Coding Session" loading="lazy">
-              <div class="gallery-overlay"><span class="view-btn">🔍 Expand</span></div>
-            </div>
-            <div class="gallery-caption">
-              <h4>Collaborative Coding</h4>
-              <p>Sprint debugging &amp; pair programming at Kairos Cafe workstation.</p>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="gallery-card gallery-trigger"
+            data-gallery-index="3"
+            data-src="assets/images/session_2.jpg"
+            data-title="Team Standup &amp; Demo"
+            data-caption="Technical discussion and walkthrough of frontend layouts during team standup."
+            data-reveal
+            data-delay="120"
+          >
+            <span class="gallery-frame">
+              <img src="assets/images/session_2.jpg" alt="Technical discussion and frontend layout walkthrough with peers" width="551" height="410" loading="lazy">
+              <span class="photo-hint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              </span>
+            </span>
+            <span class="gallery-caption">
+              <span class="gallery-title">Team Standup &amp; Demo</span>
+              <span class="gallery-sub">Walking through responsive layouts and semantic markup.</span>
+            </span>
+          </button>
 
-          <!-- Session 2 -->
-          <div class="gallery-item glass-card" data-img="assets/images/session_2.jpg" data-caption="Technical discussion and presentation of frontend layouts during team standup.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/session_2.jpg" alt="Technical Discussion" loading="lazy">
-              <div class="gallery-overlay"><span class="view-btn">🔍 Expand</span></div>
-            </div>
-            <div class="gallery-caption">
-              <h4>Team Standup &amp; Demo</h4>
-              <p>Walking through responsive layouts and semantic tags with peers.</p>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="gallery-card gallery-trigger"
+            data-gallery-index="4"
+            data-src="assets/images/award_2.jpg"
+            data-title="BSCS Cohort Milestone"
+            data-caption="Full cohort of BSCS interns holding their certificates of completion."
+            data-reveal
+          >
+            <span class="gallery-frame">
+              <img src="assets/images/award_2.jpg" alt="Full cohort of BSCS interns holding certificates of completion" width="601" height="448" loading="lazy">
+              <span class="photo-hint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              </span>
+            </span>
+            <span class="gallery-caption">
+              <span class="gallery-title">BSCS Cohort Milestone</span>
+              <span class="gallery-sub">Marking the completion of 324 practicum hours.</span>
+            </span>
+          </button>
 
-          <!-- Award 2 -->
-          <div class="gallery-item glass-card" data-img="assets/images/award_2.jpg" data-caption="Full cohort of BSCS Interns holding their certificates of completion.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/award_2.jpg" alt="Full Cohort of BSCS Interns" loading="lazy">
-              <div class="gallery-overlay"><span class="view-btn">🔍 Expand</span></div>
-            </div>
-            <div class="gallery-caption">
-              <h4>BSCS Cohort Milestone</h4>
-              <p>Celebrating the successful conclusion of 324 practicum hours.</p>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="gallery-card gallery-trigger"
+            data-gallery-index="5"
+            data-src="assets/images/session_7.jpg"
+            data-title="Afternoon Lab Focus"
+            data-caption="Late afternoon coding session at Kairos Coffee 2nd Floor."
+            data-reveal
+            data-delay="60"
+          >
+            <span class="gallery-frame">
+              <img src="assets/images/session_7.jpg" alt="Late afternoon coding session working on frontend and Git labs" width="550" height="411" loading="lazy">
+              <span class="photo-hint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              </span>
+            </span>
+            <span class="gallery-caption">
+              <span class="gallery-title">Afternoon Lab Focus</span>
+              <span class="gallery-sub">Focused work on responsive forms, Git, and CSS cascade.</span>
+            </span>
+          </button>
 
-          <!-- Session 7 -->
-          <div class="gallery-item glass-card" data-img="assets/images/session_7.jpg" data-caption="Late afternoon coding session at Kairos Coffee 2nd floor.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/session_7.jpg" alt="Afternoon Coding Session" loading="lazy">
-              <div class="gallery-overlay"><span class="view-btn">🔍 Expand</span></div>
-            </div>
-            <div class="gallery-caption">
-              <h4>Afternoon Lab Focus</h4>
-              <p>Deep work on responsive forms, LearnGitBranching, and CSS cascade.</p>
-            </div>
-          </div>
-
-          <!-- Award 8 -->
-          <div class="gallery-item glass-card" data-img="assets/images/award_8.jpg" data-caption="Cohort celebration at Kairos Cafe entrance following completion.">
-            <div class="gallery-img-wrapper">
-              <img src="assets/images/award_8.jpg" alt="Cohort Celebration" loading="lazy">
-              <div class="gallery-overlay"><span class="view-btn">🔍 Expand</span></div>
-            </div>
-            <div class="gallery-caption">
-              <h4>Kairos Cafe Headquarters</h4>
-              <p>Group photo at the company entrance upon completing our training.</p>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="gallery-card gallery-trigger"
+            data-gallery-index="6"
+            data-src="assets/images/award_8.jpg"
+            data-title="Kairos Cafe Headquarters"
+            data-caption="Cohort group photo at the Kairos Coffee entrance following completion."
+            data-reveal
+            data-delay="120"
+          >
+            <span class="gallery-frame">
+              <img src="assets/images/award_8.jpg" alt="Group photo of the trainee cohort outside Kairos Coffee" width="601" height="449" loading="lazy">
+              <span class="photo-hint" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+              </span>
+            </span>
+            <span class="gallery-caption">
+              <span class="gallery-title">Kairos Cafe Entrance</span>
+              <span class="gallery-sub">Group photo outside the host office after awarding.</span>
+            </span>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- Supervisor Evaluation & Reflection -->
-    <section class="eval-section" id="evaluation">
+    <!-- 04. Evaluation & Reflection -->
+    <section class="section section--tinted" id="evaluation">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-badge">ASSESSMENT &amp; VERIFICATION</span>
-          <h2 class="section-title">Evaluation &amp; <span class="gradient-text">Performance Review</span></h2>
-          <p class="section-subtitle">Official feedback rendered by On-the-Job Training Supervisor Enrico Emil Dela Rosa and OJT Coordinator Virgilio F. Tuga Jr.</p>
+        <div class="section-head" data-reveal>
+          <span class="section-index">04 — Assessment</span>
+          <h2 class="section-title">Performance <em>Evaluation</em></h2>
+          <p class="section-desc">
+            Results from the official NEMSU On-the-Job Training Monitoring Form, signed August 21, 2026.
+          </p>
         </div>
 
         <div class="eval-grid">
-          <!-- Scores Card -->
-          <div class="eval-card glass-card">
-            <div class="eval-header">
-              <div class="eval-badge">Rating: 5.0 / 5.0 (Excellent)</div>
-              <h3 class="eval-title">Competency Evaluation</h3>
-            </div>
-            
-            <div class="eval-rubric">
-              <div class="rubric-row">
-                <span class="rubric-label">Reports to Duty Regularly &amp; Punctuality</span>
-                <div class="rubric-bar-wrap"><div class="rubric-bar" style="width: 100%;"></div></div>
-                <span class="rubric-val">5 / 5</span>
+          <!-- 4-Domain NEMSU Scorecard -->
+          <div class="eval-panel" data-reveal>
+            <div class="eval-score-head">
+              <div class="eval-big-score">
+                <span class="score-num">5.0</span>
+                <span class="score-den">/ 5.0</span>
               </div>
-              <div class="rubric-row">
-                <span class="rubric-label">Demonstrates Technical / Job Skills</span>
-                <div class="rubric-bar-wrap"><div class="rubric-bar" style="width: 100%;"></div></div>
-                <span class="rubric-val">5 / 5</span>
-              </div>
-              <div class="rubric-row">
-                <span class="rubric-label">Completes Tasks within Expected Time</span>
-                <div class="rubric-bar-wrap"><div class="rubric-bar" style="width: 100%;"></div></div>
-                <span class="rubric-val">5 / 5</span>
-              </div>
-              <div class="rubric-row">
-                <span class="rubric-label">Shows Willingness to Learn &amp; Accept Feedback</span>
-                <div class="rubric-bar-wrap"><div class="rubric-bar" style="width: 100%;"></div></div>
-                <span class="rubric-val">5 / 5</span>
-              </div>
-              <div class="rubric-row">
-                <span class="rubric-label">Demonstrates Initiative &amp; Problem Solving</span>
-                <div class="rubric-bar-wrap"><div class="rubric-bar" style="width: 100%;"></div></div>
-                <span class="rubric-val">5 / 5</span>
-              </div>
-              <div class="rubric-row">
-                <span class="rubric-label">Professionalism, Work Ethics &amp; Integrity</span>
-                <div class="rubric-bar-wrap"><div class="rubric-bar" style="width: 100%;"></div></div>
-                <span class="rubric-val">5 / 5</span>
+              <div class="eval-score-meta">
+                <span class="score-rating">Excellent</span>
+                <span class="score-sub">19 of 19 monitoring indicators rated 5</span>
               </div>
             </div>
 
-            <div class="eval-sign-row">
-              <div class="signer">
-                <span class="signer-name">Enrico Emil Dela Rosa</span>
-                <span class="signer-role">Immediate Supervisor / Software Engineer, Raicom LLC</span>
+            <div class="domain-list" id="domain-list">
+              <div class="domain-row">
+                <div class="domain-head">
+                  <span class="domain-name">Attendance &amp; Punctuality</span>
+                  <span class="domain-score">4 / 4 items · <strong>5.0</strong></span>
+                </div>
+                <div class="domain-track" role="img" aria-label="Attendance and Punctuality rated 5 out of 5 across 4 items">
+                  <span class="domain-fill"></span>
+                </div>
               </div>
-              <div class="signer">
-                <span class="signer-name">Virgilio F. Tuga Jr. MSCS (CAR)</span>
-                <span class="signer-role">OJT Coordinator / Faculty Monitor, NEMSU</span>
+
+              <div class="domain-row">
+                <div class="domain-head">
+                  <span class="domain-name">Work Performance</span>
+                  <span class="domain-score">6 / 6 items · <strong>5.0</strong></span>
+                </div>
+                <div class="domain-track" role="img" aria-label="Work Performance rated 5 out of 5 across 6 items">
+                  <span class="domain-fill"></span>
+                </div>
+              </div>
+
+              <div class="domain-row">
+                <div class="domain-head">
+                  <span class="domain-name">Work Attitude &amp; Professionalism</span>
+                  <span class="domain-score">5 / 5 items · <strong>5.0</strong></span>
+                </div>
+                <div class="domain-track" role="img" aria-label="Work Attitude and Professionalism rated 5 out of 5 across 5 items">
+                  <span class="domain-fill"></span>
+                </div>
+              </div>
+
+              <div class="domain-row">
+                <div class="domain-head">
+                  <span class="domain-name">Documentation &amp; Compliance</span>
+                  <span class="domain-score">4 / 4 items · <strong>5.0</strong></span>
+                </div>
+                <div class="domain-track" role="img" aria-label="Documentation and Compliance rated 5 out of 5 across 4 items">
+                  <span class="domain-fill"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="signatories">
+              <div class="signatory">
+                <span class="signatory-name">Enrico Emil Dela Rosa</span>
+                <span class="signatory-role">Immediate Supervisor · Software Engineer, Raicom LLC</span>
+              </div>
+              <div class="signatory">
+                <span class="signatory-name">Virgilio F. Tuga Jr., MSCS (CAR)</span>
+                <span class="signatory-role">OJT Coordinator · Faculty Monitor, NEMSU</span>
               </div>
             </div>
           </div>
 
-          <!-- Supervisor Quotes & Reflection -->
-          <div class="reflection-card glass-card">
-            <h3 class="reflection-title">Supervisor Insights &amp; Intern Reflection</h3>
-            
-            <div class="supervisor-quote-box">
-              <span class="quote-tag">Supervisor's Noted Strength</span>
-              <p class="quote-body">“Familiar with A.I. use and modern developer workflows.”</p>
-            </div>
+          <!-- Verbatim Quotes & Honest Reflection -->
+          <div class="reflection-panel" data-reveal data-delay="90">
+            <h3 class="reflection-label">Supervisor Comments <span>(verbatim)</span></h3>
 
-            <div class="supervisor-quote-box box-amber">
-              <span class="quote-tag">Area for Continuous Growth</span>
-              <p class="quote-body">“Needs more experience reading/writing code without A.I. assistance.”</p>
-            </div>
+            <blockquote class="eval-quote">
+              <span class="quote-kicker">Noted Strength</span>
+              <p>“Familiar with AI use”</p>
+            </blockquote>
 
-            <div class="intern-reflection-text">
-              <h4>My Takeaway &amp; Growth:</h4>
+            <blockquote class="eval-quote eval-quote--growth">
+              <span class="quote-kicker">Area for Improvement</span>
+              <p>“Needs more experience reading/writing code without AI assistance”</p>
+            </blockquote>
+
+            <div class="reflection-body">
+              <h4>Reflection</h4>
               <p>
-                This candid feedback from our supervisor Enrico was one of the most transformative insights of my internship. 
-                While leveraging AI models like Gemini and Claude gives developer velocity, true engineering maturity requires 
-                deep fluency in the core mechanics: tracing memory and runtime execution, mastering CSS inheritance by hand, 
-                writing raw SQL queries with complex multi-table joins, and dissecting stack traces line-by-line. 
-                My OJT at Raicom LLC transformed me into a deliberate, resilient software engineer.
+                That candid note was the most useful takeaway of the internship. AI tools speed up prototyping and troubleshooting, yet leaning on them too early makes it easy to gloss over fundamentals. Since finishing the practicum, I have been spending deliberate time reading unfamiliar code line by line, writing CSS layouts and SQL joins by hand, and tracing errors directly from stack traces before reaching for assistance.
               </p>
             </div>
           </div>
@@ -951,84 +871,120 @@
       </div>
     </section>
 
-    <!-- Peer Cohort Strip -->
-    <section class="cohort-section">
-      <div class="container text-center">
-        <h3 class="cohort-title">Raicom LLC 2026 Developer Trainee Cohort</h3>
-        <p class="cohort-subtitle">Sharing this milestone alongside fellow BSCS interns from North Eastern Mindanao State University:</p>
-        
-        <div class="cohort-tags">
-          <span class="cohort-tag">Mary Rose L. Fallarco</span>
-          <span class="cohort-tag">Ritchelene E. Briones</span>
-          <a href="https://sumogba-blogsite.vercel.app/" target="_blank" rel="noopener noreferrer" class="cohort-tag cohort-link" title="Visit Somogba's Blogsite">Mares Susette V. Somogba ↗</a>
-          <span class="cohort-tag">Roi Vincent D. Salimbagat</span>
-          <span class="cohort-tag">Shania P. Besana</span>
-          <span class="cohort-tag highlight">Kieser Leandro Y. Loren</span>
-          <span class="cohort-tag">Bryan Joe O. Evangelista</span>
-          <span class="cohort-tag">Venz Andrew P. Dagohoy</span>
-          <span class="cohort-tag">Ralf Fernandez</span>
-          <span class="cohort-tag">Josepito Quizada Jr.</span>
-          <span class="cohort-tag">John Dexter Obut</span>
+    <!-- Understated Peer Cohort Band -->
+    <section class="cohort-band" aria-labelledby="cohort-heading">
+      <div class="container" data-reveal>
+        <div class="cohort-inner">
+          <div class="cohort-intro">
+            <h2 class="cohort-title" id="cohort-heading">2026 Trainee Cohort</h2>
+            <p class="cohort-sub">11-member BSCS cohort from NEMSU deployed at Raicom LLC.</p>
+          </div>
+          <ul class="cohort-list">
+            <li>Mary Rose L. Fallarco</li>
+            <li>Ritchelene E. Briones</li>
+            <li>
+              <a href="https://sumogba-blogsite.vercel.app/" target="_blank" rel="noopener noreferrer" class="cohort-link">
+                <span>Mares Susette V. Somogba</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </li>
+            <li>Roi Vincent D. Salimbagat</li>
+            <li>Shania P. Besana</li>
+            <li class="is-self">Kieser Leandro Y. Loren</li>
+            <li>Bryan Joe O. Evangelista</li>
+            <li>Venz Andrew P. Dagohoy</li>
+            <li>Ralf Fernandez</li>
+            <li>Josepito Quizada Jr.</li>
+            <li>John Dexter Obut</li>
+          </ul>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Site Footer -->
+  <!-- Minimal Footer -->
   <footer class="site-footer">
-    <div class="container footer-content">
-      <div class="footer-left">
-        <div class="footer-logo">
-          <span class="logo-name">KIESER LEANDRO Y. LOREN</span>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-identity">
+          <img src="assets/images/nemsu_logo.jpeg" alt="North Eastern Mindanao State University Seal" class="footer-seal" width="40" height="40" loading="lazy">
+          <div>
+            <p class="footer-name">Kieser Leandro Y. Loren</p>
+            <p class="footer-meta">
+              BSCS 3CS-C · North Eastern Mindanao State University, Tandag Campus.<br>
+              Practicum at Raicom LLC, Pimentel St., Brgy. Telaje, Tandag City.
+            </p>
+          </div>
         </div>
-        <p class="footer-desc">
-          Bachelor of Science in Computer Science (BSCS) • North Eastern Mindanao State University (NEMSU), Tandag Campus.
-          Practicum training rendered at Raicom LLC, Kairos Coffee 2nd Floor, Tandag City.
-        </p>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Sections</h3>
+            <a href="#projects">Projects</a>
+            <a href="#journal">Logbook</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#evaluation">Evaluation</a>
+          </div>
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer">GitHub (@K1ezy)</a>
+            <div class="email-row">
+              <a href="mailto:kieserleandro@gmail.com">kieserleandro@gmail.com</a>
+              <button type="button" class="copy-btn" id="btn-copy-email" aria-label="Copy email address" title="Copy email">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+            </div>
+            <a href="https://www.nemsu.edu.ph" target="_blank" rel="noopener noreferrer">NEMSU Portal</a>
+          </div>
+        </div>
       </div>
 
-      <div class="footer-links">
-        <div class="footer-col">
-          <h4>Navigation</h4>
-          <a href="#overview">Overview</a>
-          <a href="#journal">Weekly Journal</a>
-          <a href="#terminal">CLI Shell</a>
-          <a href="#projects">GitHub Projects</a>
-          <a href="#gallery">Documentation</a>
-        </div>
-        <div class="footer-col">
-          <h4>Profiles</h4>
-          <a href="https://github.com/K1ezy" target="_blank" rel="noopener noreferrer">GitHub (@K1ezy)</a>
-          <a href="mailto:kieserleandro@gmail.com">kieserleandro@gmail.com</a>
-          <a href="https://www.nemsu.edu.ph" target="_blank" rel="noopener noreferrer">NEMSU Official</a>
-          <a href="https://sumogba-blogsite.vercel.app/" target="_blank" rel="noopener noreferrer">Classmate Blogsite</a>
-        </div>
+      <div class="footer-bottom">
+        <p>© 2026 Kieser Leandro Y. Loren</p>
+        <button type="button" class="top-btn" id="btn-back-to-top" aria-label="Scroll back to top">
+          <span>Back to top</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+        </button>
       </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>© 2026 Kieser Leandro Y. Loren. All rights reserved. Built with modern semantic HTML5, Vanilla CSS, and JavaScript.</p>
-      <button class="back-to-top" id="btn-back-to-top" aria-label="Back to top">↑ Back to Top</button>
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog">
-    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
-    <div class="lightbox-content">
-      <button class="lightbox-close" id="lightbox-close" aria-label="Close modal">✕</button>
-      <img src="" alt="Enlarged view" class="lightbox-img" id="lightbox-img">
-      <div class="lightbox-caption" id="lightbox-caption"></div>
+  <!-- Native Accessible Lightbox Dialog -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title" aria-describedby="lightbox-caption">
+    <div class="lightbox-shell">
+      <div class="lightbox-bar">
+        <span class="lightbox-counter" id="lightbox-counter">1 / 7</span>
+        <button type="button" class="lightbox-icon-btn" id="lightbox-close" aria-label="Close image viewer">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Previous image">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img src="" alt="" class="lightbox-img" id="lightbox-img">
+          <figcaption class="lightbox-meta">
+            <strong class="lightbox-title" id="lightbox-title"></strong>
+            <span class="lightbox-caption" id="lightbox-caption"></span>
+          </figcaption>
+        </figure>
+
+        <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Next image">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
     </div>
+  </dialog>
+
+  <!-- Subtle Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+    <span id="toast-message">Email copied to clipboard</span>
   </div>
 
-  <!-- Toast Notification -->
-  <div class="toast-notification" id="toast" role="status" aria-live="polite">
-    <span class="toast-icon">✓</span>
-    <span class="toast-message" id="toast-message">Link copied to clipboard!</span>
-  </div>
-
-  <!-- Scripts -->
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4" defer></script>
 </body>
 </html>
